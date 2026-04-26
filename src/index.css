@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;700&display=swap');
+@import url('https://fonts.cdnfonts.com/css/neue-montreal');
+
+@import "tailwindcss";
+
+@theme {
+  --color-brand-bg: #050a14;
+  --color-brand-primary: #1a6fff;
+  --color-brand-gold: #c9a84c;
+  --color-brand-surface: #0d1825;
+  --color-brand-text: #e8edf5;
+  --color-brand-muted: #4a6080;
+
+  --font-display: "Neue Montreal", "Canela", "Editorial New", serif;
+  --font-body: "Instrument Serif", serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+body {
+  background-color: var(--color-brand-bg);
+  color: var(--color-brand-text);
+  font-family: var(--font-body);
+  margin: 0;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6, .font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-brand-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-brand-muted);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brand-primary);
+}
+
+.glass {
+  background: rgba(13, 24, 37, 0.4);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.neon-border:hover {
+  box-shadow: 0 0 15px rgba(26, 111, 255, 0.5);
+  border-color: rgba(26, 111, 255, 0.8);
+}
